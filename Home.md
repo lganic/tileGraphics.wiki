@@ -66,8 +66,8 @@ to make a fullscreen use this bool
 
 really quickly lets show how to start the screen with a different pallete other than standard
 
-`tempPalette=tileGraphics.colorPalette((0,0,0),(100,100,100),(200,200,200))`
-`graphicsObject=tileGraphics.graphics(15,10,palette=tempPalette)`
+`tempPalette=tileGraphics.colorPalette((0,0,0),(100,100,100),(200,200,200))
+graphicsObject=tileGraphics.graphics(15,10,palette=tempPalette)`
 
 lets talk about some more advanced usage of the put command and its related commands.
 
@@ -149,7 +149,7 @@ then check the selected key
 
 this can be done in a bit more of a streamlined way like this
 
-`graphicsObject.checkKey(tileGraphics.keycodes("w"))`
+`graphicsObject.checkKey(tileGraphics.keycodes["w"])`
 
 now let's talk about the fun stuff, sprites
 one of my favorite parts about tileGraphics is how easy it is to create and work with sprites
@@ -161,8 +161,8 @@ the sprite will always be scaled to the size of 1 tile, to get around this sizeS
 
 to specify the folder which the sprite is in you can do it one of two ways:
 
-`sprite=tileGraphics.sprite(graphicsObject,"imageFolder\\sprite.png")`
-`sprite=tileGraphics.sprite(graphicsObject,"sprite.png",folder="imageFolder")`
+`sprite=tileGraphics.sprite(graphicsObject,"imageFolder\\sprite.png")
+sprite=tileGraphics.sprite(graphicsObject,"sprite.png",folder="imageFolder")`
 
 if you want to add transparency to the sprite, simply specify which color is the color used in the image for transparency. in this example white was used as the transparent color
 
