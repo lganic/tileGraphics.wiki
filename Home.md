@@ -214,8 +214,11 @@ the .cplx file simply tells tileGraphics what images compose the complex sprite 
 an example of what the contents of a .cplx file would be:
 
 `enemy-top-left.png 0 0
+
 enemy-top-right.png 1 0
+
 enemy-bottom-left.png 0 1
+
 enemy-bottom-right.png 1 1`
 
 this describes a complex sprite with a width of 2 tiles and a height of 2 tiles
