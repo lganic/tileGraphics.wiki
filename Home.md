@@ -11,7 +11,7 @@ first import tileGraphics
 
 then create a screen
 
-graphicsObject=tileGraphics.graphics(15,10)
+`graphicsObject=tileGraphics.graphics(15,10)`
 
 this will initialize a new tile based screen of width 15 and height of 10
 tileGraphics automatically scales this screen to be the maximum size which will fit that ratio onto the size of the display
