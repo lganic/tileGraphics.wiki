@@ -242,6 +242,6 @@ note that because the complexSpriteManager is constructed based on the .cplx fil
 for example, let's say that one of the files contained within the directory "complex" is "enemy.cplx"
 to put this on the screen we can simply say
 
-graphicsObject.putComplexSprite(3,2,cplxmng.get("enemy"))
+`graphicsObject.putComplexSprite(3,2,cplxmng.get("enemy"))`
 
-while you're here I'm gonna mention that text boxes are in tileGraphics, but they are not very well implemented, I'm still working on ironing out the implementation, as I'm still not quite sure how I want them to work so anything that you make using text boxes might break in future releases of tileGraphics but one of the things I try to maintain with this project is backwards compatability.
+while you're here I'm gonna mention that text boxes are in tileGraphics, but they are not very well implemented, I'm still working on ironing out the implementation, as I'm still not quite sure how I want them to work so anything that you make using text boxes might break in future releases of tileGraphics but one of the things I try to maintain with this project is backwards compatibility.
